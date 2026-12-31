@@ -1,3 +1,14 @@
+fork-plugin (3.2.1) unstable; urgency=medium
+
+  * fork_requests.h is Xorg-only: move it
+  * move fork_requests header
+  * doc: readme.md
+  * .gitignore
+  * ci: debian build
+  * debug
+
+ -- Michal Maruska <mmaruska@gmail.com>  Thu, 31 Dec 2026 16:38:25 +0100
+
 fork-plugin (3.2.0) unstable; urgency=medium
 
   * build using Conan package of the core library
