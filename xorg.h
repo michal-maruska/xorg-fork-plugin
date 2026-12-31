@@ -1,7 +1,7 @@
 #pragma once
 
 extern "C" {
-#include "fork_requests.h"
+#include "forking_machine/fork_requests.h"
 #undef max
 #undef min
 }
