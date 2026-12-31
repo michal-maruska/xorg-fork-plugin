@@ -1,0 +1,4 @@
+/build/
+/stage/
+# this should be global:
+CMakeUserPresets.json
